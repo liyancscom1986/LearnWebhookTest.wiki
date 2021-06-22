@@ -1,1 +1,1 @@
-test call azure function.
+test secure key.
