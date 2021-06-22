@@ -1,1 +1,1 @@
-test wiki.
+test call azure function.
